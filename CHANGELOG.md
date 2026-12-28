@@ -13,6 +13,9 @@ All notable changes to Scannora. Versions follow [Semantic Versioning](https://s
 - ID card mode only accepts card-shaped outlines, so it doesn't take a stray edge on the desk for a card.
 - Removed a network-state permission that came along with the camera library. Scannora never used it.
 
+### Fixed
+- Tapping Done while pictures were still importing no longer drops the ones that were left.
+
 ## 1.0.0 (28 December 2026)
 
 First release.

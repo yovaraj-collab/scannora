@@ -2,6 +2,7 @@ package com.yovaraj.scannora.data
 
 import android.content.ContentResolver
 import android.content.Context
+import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
@@ -26,6 +27,8 @@ object Importer {
     fun add(c: Context, d: Doc, uris: List<Uri>, cards: Boolean = false, done: (Int, Int) -> Unit) {
         val cr = c.applicationContext.contentResolver
         val filter = Prefs.filter
+        // Access to picked files normally ends when their screen closes. Hold on to it until all are read.
+        val held = uris.filter { runCatching { cr.takePersistableUriPermission(it, Intent.FLAG_GRANT_READ_URI_PERMISSION) }.isSuccess }
         Store.background {
             var added = 0
             var failed = 0
@@ -63,6 +66,7 @@ object Importer {
                 }
             }
             card?.let { attach(d, it) }
+            held.forEach { runCatching { cr.releasePersistableUriPermission(it, Intent.FLAG_GRANT_READ_URI_PERMISSION) } }
             Store.main { done(added, failed) }
         }
     }
