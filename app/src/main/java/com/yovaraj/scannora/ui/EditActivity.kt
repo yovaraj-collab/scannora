@@ -242,7 +242,7 @@ class EditActivity : Screen() {
         fun change(to: Int) { keep(); panel.removeAllViews(); cropPanel(to) }
         if (page.sides.size > 1) panel.addView(
             choices(listOf(0 to getString(R.string.front), 1 to getString(R.string.back_side)), at) { change(it) },
-            lin(WRAP, WRAP) { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(10) },
+            lin(MATCH, WRAP) { setMargins(dp(12), dp(10), dp(12), 0) },
         )
         loader.execute {
             val b = try { upright(src) } catch (e: Exception) { null }
