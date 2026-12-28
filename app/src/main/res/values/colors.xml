@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: navy, blue, cyan and orange from the icon pack -->
+    <color name="navy">#082653</color>
+    <color name="cyan">#19BDF2</color>
+    <color name="orange">#FF9D16</color>
+    <color name="icon_background">#FFFFFF</color>
+
+    <color name="bg">#F5F8FF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#082653</color>
+    <color name="soft">#5A6B87</color>
+    <color name="line">#DDE5F3</color>
+    <color name="accent">#0669DB</color>
+    <color name="accent_soft">#E2EEFF</color>
+    <color name="danger">#C62F2F</color>
+</resources>
