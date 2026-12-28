@@ -85,7 +85,7 @@ Android 8.0 or newer. Text recognition reads the Latin alphabet (English and mos
 
 ## Install
 
-Open the Scannora APK on the phone and allow installs from that source when asked.
+Download the APK from the [Releases page](https://github.com/yovaraj-collab/scannora/releases), open it on the phone and allow installs from that source when asked.
 
 ## Build
 

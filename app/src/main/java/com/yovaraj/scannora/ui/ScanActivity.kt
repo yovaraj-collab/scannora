@@ -116,7 +116,7 @@ class ScanActivity : Screen() {
             toast(R.string.importing)
             Importer.add(this, need(), uris, cards) { ok, bad ->
                 if (bad > 0) toast(resources.getQuantityString(R.plurals.import_failed, bad, bad), true)
-                if (ok > 0) open()
+                if (ok > 0 && !isFinishing) open()
             }
         }
     }
