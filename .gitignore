@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+rust/target/
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+# Signing: never publish these
+*.jks
+*.keystore
+keystore.properties
+
+*.apk
+*.aab
